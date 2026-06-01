@@ -1,6 +1,8 @@
-# Mapa de Resenas
+# Explorador Urbano — Mapa de Reseñas
 
-Aplicacion full-stack para descubrir, publicar, guardar y resenar lugares en un mapa interactivo. El proyecto tiene un frontend en React/Vite y un backend en Express con Prisma sobre una base MySQL compatible.
+Plataforma web interactiva para descubrir, publicar y reseñar lugares locales en **Zarzal, Valle del Cauca**. Los habitantes pueden explorar negocios, parques, sitios turísticos y servicios sobre un mapa interactivo, dejar reseñas con fotos, guardar favoritos y recibir recomendaciones personalizadas.
+
+El proyecto fue desarrollado como trabajo académico por estudiantes de la Universidad del Valle sede Zarzal.
 
 ## Tabla De Contenido
 
@@ -18,6 +20,7 @@ Aplicacion full-stack para descubrir, publicar, guardar y resenar lugares en un 
 - [Despliegue](#despliegue)
 - [Verificacion](#verificacion)
 - [Solucion De Problemas](#solucion-de-problemas)
+- [Documentacion Adicional](#documentacion-adicional)
 
 ## Estado Del Proyecto
 
@@ -616,7 +619,18 @@ En plan gratuito Render puede dormir el servicio por inactividad. La primera sol
 ## Notas Para Nuevos Desarrolladores
 
 - Mantener el frontend y backend como proyectos separados.
-- No introducir React Router sin una decision previa; la navegacion actual vive en estado.
+- No introducir React Router sin una decision previa; la navegacion actual vive en estado en `App.jsx`.
 - No cambiar contratos de API sin actualizar frontend y README.
-- Evitar subir secretos reales.
+- Evitar subir secretos reales al repositorio.
 - Si se agrega una tabla nueva, crear migracion Prisma y documentar el flujo de despliegue.
+- La rama activa de desarrollo es `develop`; `main` recibe los merges estables.
+- Para inspeccionar la base de datos en desarrollo: `npm run prisma:studio` desde `/backend`.
+
+## Documentacion Adicional
+
+| Documento | Descripcion |
+|-----------|-------------|
+| [`docs/FINALIZACION.md`](docs/FINALIZACION.md) | Resumen de cierre del proyecto: objetivos, decisiones tecnicas y limitaciones |
+| [`ARCHITECTURE.md`](ARCHITECTURE.md) | Diagrama de arquitectura inicial (referencia historica) |
+| [`docs/Guia_MySQL_Prisma.md`](docs/Guia_MySQL_Prisma.md) | Guia de configuracion de base de datos |
+| [`docs/superpowers/plans/`](docs/superpowers/plans/) | Planes de implementacion por historia de usuario |
