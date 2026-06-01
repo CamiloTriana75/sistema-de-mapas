@@ -92,7 +92,8 @@ model Resena {
   usuario  Usuario  @relation(fields: [usuarioId], references: [id])
   reportes Reporte[]
 
-  @@unique([lugarId, usuarioId])
+  @@index([lugarId])
+  @@index([usuarioId])
   @@map("resenas")
 }
 
