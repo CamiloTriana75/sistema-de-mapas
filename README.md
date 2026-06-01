@@ -633,4 +633,3 @@ En plan gratuito Render puede dormir el servicio por inactividad. La primera sol
 | [`docs/FINALIZACION.md`](docs/FINALIZACION.md) | Resumen de cierre del proyecto: objetivos, decisiones tecnicas y limitaciones |
 | [`ARCHITECTURE.md`](ARCHITECTURE.md) | Diagrama de arquitectura inicial (referencia historica) |
 | [`docs/Guia_MySQL_Prisma.md`](docs/Guia_MySQL_Prisma.md) | Guia de configuracion de base de datos |
-| [`docs/superpowers/plans/`](docs/superpowers/plans/) | Planes de implementacion por historia de usuario |

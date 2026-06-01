@@ -159,7 +159,7 @@ Base de datos: MySQL 8
 2. La rama activa de desarrollo es `develop`; `main` recibe los merges estables
 3. Las variables de entorno necesarias están documentadas en `README.md` (sección *Instalación*)
 4. Para inspeccionar la base de datos: `npm run prisma:studio` desde `/backend`
-5. Los planes de implementación de historias de usuario están en `docs/superpowers/plans/`
+5. Los scripts de seed están en `backend/src/scripts/seed.js`
 
 ---
 
