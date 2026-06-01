@@ -384,7 +384,7 @@ function AppContent() {
       await fetchRecommendations();
       showToast('Reseña publicada');
     } catch (err) {
-      showToast(err.response?.data?.message || 'Ya has reseñado este lugar', 'error');
+      showToast(err.response?.data?.message || 'No se pudo publicar la reseña', 'error');
       return false;
     }
   };

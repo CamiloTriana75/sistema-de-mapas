@@ -377,21 +377,6 @@ export const agregarResena = async (req, res) => {
     if (imageError) {
       return res.status(400).json({ success: false, message: imageError });
     }
-
-    // Verificar si el usuario ya reseñó este lugar
-    const resenaExistente = await prisma.resena.findUnique({
-      where: {
-        lugarId_usuarioId: {
-          lugarId: id,
-          usuarioId: usuarioId,
-        }
-      }
-    });
-
-    if (resenaExistente) {
-      return res.status(400).json({ success: false, message: 'Ya has reseñado este lugar' });
-    }
-
     // Crear la reseña
     const nuevaResena = await prisma.resena.create({
       data: {
