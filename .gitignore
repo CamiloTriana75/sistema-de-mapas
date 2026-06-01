@@ -54,3 +54,7 @@ coverage/
 .netlify
 
 /.qwen
+/.claude
+/.superpowers
+/.agents
+/.docs/superpowers
